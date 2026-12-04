@@ -1,5 +1,15 @@
 # MPD Current-Attachment Program
 
+**In plain terms.** A magnetoplasmadynamic (MPD) thruster is an electric
+rocket engine that pushes ionized gas out with its own magnetic field, and
+where the current attaches to the electrodes decides how much thrust it
+makes. This repository builds a simulation of one well-measured laboratory
+thruster and scores it against published measurements, which were collected
+into a table before any solver was written. So far it reproduces the
+measured pressure at the cathode tip within 4.4% without being fitted to
+it, and it still under-predicts exhaust thrust (about 76% of the measured
+value); both results are in the status below.
+
 Working repo for the program defined in `program.md`: the deliverable is a
 *current-attachment predictor*; the analytic scaling relations are the
 baseline to beat. Validation target is the Princeton Benchmark Thruster
